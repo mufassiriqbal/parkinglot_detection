@@ -1,0 +1,13 @@
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 3
+names: ['bike', 'car', 'free']
+
+roboflow:
+  workspace: mufassirs-workspace
+  project: parkingmonitoring
+  version: dataset
+  license: Platform Dataset License 1.0
+  url: https://universe.roboflow.com/mufassirs-workspace/parkingmonitoring/dataset/dataset
